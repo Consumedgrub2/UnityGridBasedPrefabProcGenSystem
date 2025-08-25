@@ -11,7 +11,7 @@ I ended up going on about a 2 week journey to build this system from scratch usi
 It was trial and error and lots of all nighters within those two weeks but I finished a fully functional system. It's based off an idea called *Wave Function Collapse* which takes inspiration from
 quantum mechanics. As one room is placed (Collapsed), the rooms around that one are whittled down in terms of what they can be until they eventually collapse to conform to the rooms around them.
 
-Wanna see it in action without opening any code? Get a build of the example unity project for Linux and windows in the (Releases tab)[].
+Wanna see it in action without opening any code? Get a build of the example unity project for Linux and windows in the [Releases tab](https://github.com/Consumedgrub2/UnityGridPrefabProcGenSystem/releases).
 
 ## Features
 - Customizable room prefabs (Make your own prefabs, drop them into the system and generate)
@@ -24,9 +24,10 @@ Wanna see it in action without opening any code? Get a build of the example unit
 - Included example for a simple room and generic object culling system for performance
 - Included room prefab example models that are MIT licensed as well (Everything in this repository is MIT)
 - Included example unity project build
+- Oh yeah, all of the code is commented for your convenience <- Godsend right there (I will eventually make a wiki for this repository explaining how the system functions in detail)
 
 ## Usage
 
-If you want to reference just the code for aid in your procgen system design, the system-specific code is under the `ProcGenSystem` directory. If you want a fully setup unity project
-example that has all of the scriptable object room connection definitions and rotation definitions, you can use the project under the `ProcGenTestProject` directory. The unity project was built in unity
+If you want to reference just the code for aid in your procgen system design, the system-specific code is under the `ProcGenSystem` directory. If you want a fully setup example unity project
+that has all of the scriptable object room connection definitions and rotation definitions, you can use the project under the `ProcGenTestProject` directory. The unity project was built in unity
 2022.3.62f1 but the system itself probably works with some older unity versions and I imagine it would work with any modern version of unity.
